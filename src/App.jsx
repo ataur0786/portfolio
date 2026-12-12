@@ -22,7 +22,12 @@ function Header() {
     <header className={`header ${scrolled ? "scrolled" : ""}`}>
       <div className="container header-inner">
         <a href="#top" className="logo">
-          AR<span>.</span>
+          {profile.photo ? (
+            <img className="nav-avatar" src={profile.photo} alt={profile.name} />
+          ) : null}
+          <span className="logo-name">
+                        {profile.name}
+          </span>
         </a>
         <button className="menu-btn" aria-label="Toggle menu" onClick={() => setOpen(!open)}>
           <span /><span /><span />

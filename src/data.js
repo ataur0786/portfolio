@@ -8,9 +8,11 @@ export const profile = {
   email: "arrehman158@gmail.com",
   phone: "+91-9639875988",
   // Add your links here. Leave empty ("") to hide the button.
-  linkedin: "",
-  github: "",
+  linkedin: "https://www.linkedin.com/in/ataur-rehman-b34305252/",
+  github: "https://github.com/ataur0786",
   resume: "/Ataur_Rehman_Resume.pdf",
+  // Put your photo in the public folder as profile.jpg. Leave "" to hide it.
+  photo: "/profile.jpg",
   tagline:
     "I build scalable enterprise web applications with C#, ASP.NET Core, SQL Server, Angular and React.js, and take them all the way to production on IIS.",
   about: [
